@@ -14,12 +14,22 @@
 
 - Download the latest [Galaxy Cursor release](https://github.com/sebastianheder01/Galaxy-Cursor/releases/latest) and extract it to a permanent local folder
 - Download and install [AutoHotkey v2](https://www.autohotkey.com/)
-- Open `click-animations` and keep `click-animations.ahk`, `impulse.bgra`, `orbit.bgra`, and `particle.bgra` together
-- Double-click `click-animations.ahk` to start the animations; each left-click plays the selected effect
-- Right-click the AutoHotkey tray icon to choose Impulse, Orbit, or Particles, toggle the animations, or exit the script
-- To start it automatically when you sign in, press `Win + R`, enter `shell:startup`, and place a shortcut to `click-animations.ahk` in that folder.
+- Open `click-animations` and double-click `click-animations.ahk` to start the animations. Each left-click plays the selected effect
+- Right-click the AutoHotkey tray icon to choose between the effects, toggle the animations, or exit the script
+- To start it automatically when you sign in, press `Win + R`, enter `shell:startup`, and place a shortcut to `click-animations.ahk` in that folder
 
-You can also hold `4`, `5`, or `6` on the numeric keypad and press `+` to select Impulse, Orbit, or Particles, or define your own hotkeys in `click-animations.ahk`. 
+On the numeric keypad, hold the number for your effect and press the numeric keypad’s `+` key.
+
+| Number to hold | Click effect |
+| --- | --- |
+| `7` | Impulse |
+| `8` | Particles |
+| `9` | Blossom |
+| `4` | Star |
+| `5` | Lightning |
+| `6` | Crystal |
+
+You can also define your own hotkeys in `click-animations.ahk`.
 The click animations work independently of Windhawk and your selected cursor scheme.
 
 ## How to get the common additional cursors
